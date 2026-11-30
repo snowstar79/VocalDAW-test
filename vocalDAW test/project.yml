@@ -1,0 +1,27 @@
+name: VocalDAW
+options:
+  bundleIdPrefix: com.snowstar
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  VocalDAW:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: VocalDAW
+        UILaunchScreen: {}
+        NSMicrophoneUsageDescription: "Нужен доступ к микрофону для записи вокала поверх бита"
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.snowstar.vocaldaw
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
